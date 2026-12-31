@@ -4,8 +4,8 @@ import { getEconomyData, setEconomyData } from '../../utils/economy.js';
 import { withErrorHandling, createError, ErrorTypes } from '../../utils/errorHandler.js';
 import { InteractionHelper } from '../../utils/interactionHelper.js';
 
-const CRIME_COOLDOWN = 20 * 60 * 1000;
-const JAIL_TIME = 2 * 60 * 60 * 1000;
+const CRIME_COOLDOWN = 1 * 10 * 1000;
+const JAIL_TIME = 1 * 1 * 30 * 1000;
 const FINE_RATE = 0.35;
 
 const CRIME_TYPES = [
