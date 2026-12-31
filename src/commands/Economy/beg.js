@@ -8,7 +8,7 @@ import { InteractionHelper } from '../../utils/interactionHelper.js';
 const COOLDOWN = 30 * 60 * 100;
 const MIN_WIN = Number(botConfig?.economy?.begMin) || 5;
 const MAX_WIN = Number(botConfig?.economy?.begMax) || 10;
-const SUCCESS_CHANCE = 0.9;
+const SUCCESS_CHANCE = 0.8;
 
 export default {
     data: new SlashCommandBuilder()
