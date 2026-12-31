@@ -11,7 +11,7 @@ const FINE_RATE = 0.0;
 const CRIME_TYPES = [
     { name: "Pickpocketing", min: 50, max: 200, risk: 0.4 },
     { name: "Burglary", min: 300, max: 1000, risk: 0.4 },
-    { name: "Bank Heist", min: 100000, max: 500000, risk: 0.98 },
+    { name: "Bank Heist", min: 100000, max: 500000, risk: 0.2 },
     { name: "Art Theft", min: 2000, max: 10000, risk: 0.7 },
     { name: "Cybercrime", min: 5000, max: 20000, risk: 0.8 },
 ];
