@@ -7,7 +7,7 @@ import { InteractionHelper } from '../../utils/interactionHelper.js';
 
 const COOLDOWN = 3 * 6 * 100;
 const MIN_WIN = Number(botConfig?.economy?.begMin) || 5;
-const MAX_WIN = Number(botConfig?.economy?.begMax) || 20;
+const MAX_WIN = Number(botConfig?.economy?.begMax) || 10;
 const SUCCESS_CHANCE = 0.9;
 
 export default {
