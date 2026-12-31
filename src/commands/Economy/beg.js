@@ -77,10 +77,10 @@ export default {
                 );
             } else {
                 const failMessages = [
-                    "The police chased you off. You got nothing.",
-                    "Someone yelled, 'Get a job!' and walked past.",
-                    "A squirrel stole the single coin you had.",
-                    "You tried to beg, but you were too embarrassed and gave up.",
+                    "Police officer carl chased you off. You got nothing.",
+                    "Frank yells, 'Im franking my Gallagher' and walks past.",
+                    "Monica stole the single coin you had.",
+                    "You tried to beg, but you were jumped by the Milkoviches.",
                 ];
 
                 replyEmbed = warningEmbed(
