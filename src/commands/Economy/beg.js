@@ -64,9 +64,9 @@ export default {
 
                 const successMessages = [
                     `A kind stranger drops **$${amountWon.toLocaleString()}** into your cup.`,
-                    `You spotted an unattended wallet! You grab **$${amountWon.toLocaleString()}** and run.`,
-                    `Someone took pity on you and gave you **$${amountWon.toLocaleString()}**!`,
-                    `You found **$${amountWon.toLocaleString()}** under a park bench.`,
+                    `You snatched someones wallet and got **$${amountWon.toLocaleString()}** and ran.`,
+                    `Someone threw some pocket change at you **$${amountWon.toLocaleString()}**!`,
+                    `You found **$${amountWon.toLocaleString()}** in a trap house.`,
                 ];
 
                 replyEmbed = successEmbed(
