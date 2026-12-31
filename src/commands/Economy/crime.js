@@ -6,7 +6,7 @@ import { InteractionHelper } from '../../utils/interactionHelper.js';
 
 const CRIME_COOLDOWN = 1 * 10 * 1000;
 const JAIL_TIME = 0 * 1 * 1 * 1000;
-const FINE_RATE = 0.35;
+const FINE_RATE = 0.1;
 
 const CRIME_TYPES = [
     { name: "Pickpocketing", min: 50, max: 200, risk: 0.4 },
