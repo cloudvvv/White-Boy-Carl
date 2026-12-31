@@ -7,7 +7,7 @@ import { BotConfig } from '../../config/bot.js';
 
 const ROB_COOLDOWN = BotConfig.economy?.cooldowns?.rob ?? 1 * 1 * 1 * 1000;
 const BASE_ROB_SUCCESS_CHANCE = BotConfig.economy?.robSuccessRate ?? 1;
-const ROB_PERCENTAGE = 0.30;
+const ROB_PERCENTAGE = 0.3;
 const FINE_PERCENTAGE = 0.3;
 
 export default {
