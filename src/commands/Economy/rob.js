@@ -5,8 +5,8 @@ import { withErrorHandling, createError, ErrorTypes } from '../../utils/errorHan
 import { InteractionHelper } from '../../utils/interactionHelper.js';
 import { BotConfig } from '../../config/bot.js';
 
-const ROB_COOLDOWN = BotConfig.economy?.cooldowns?.rob ?? 8 * 60 * 60 * 1000;
-const BASE_ROB_SUCCESS_CHANCE = BotConfig.economy?.robSuccessRate ?? 0.4;
+const ROB_COOLDOWN = BotConfig.economy?.cooldowns?.rob ?? 1 * 1 * 1 * 1000;
+const BASE_ROB_SUCCESS_CHANCE = BotConfig.economy?.robSuccessRate ?? 1;
 const ROB_PERCENTAGE = 0.30;
 const FINE_PERCENTAGE = 0.3;
 
