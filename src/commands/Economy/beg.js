@@ -5,7 +5,7 @@ import { botConfig } from '../../config/bot.js';
 import { withErrorHandling, createError, ErrorTypes } from '../../utils/errorHandler.js';
 import { InteractionHelper } from '../../utils/interactionHelper.js';
 
-const COOLDOWN = 30 * 6 * 100;
+const COOLDOWN = 1 * 60 * 1000;
 const MIN_WIN = Number(botConfig?.economy?.begMin) || 5;
 const MAX_WIN = Number(botConfig?.economy?.begMax) || 10;
 const SUCCESS_CHANCE = 0.8;
